@@ -20,25 +20,19 @@ export const Footer = () => {
               className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-zinc-900/70 hover:border-amber-400 hover:text-amber-300 transition-colors"
               target="_blank"
               rel="noreferrer"
+              aria-label="Get directions on Google Maps"
               href="https://www.google.com/maps/place/80+Kirkgate,+Wakefield+WF1+1TB/@53.6819917,-1.4964279,17z/data=!3m1!4b1!4m6!3m5!1s0x487966ff9bdb0fc3:0xeb050ee68a8d09ae!8m2!3d53.6819886!4d-1.493853!16s%2Fg%2F11ffshrpk0?entry=ttu"
             >
               <i className="fa-solid fa-map-pin" />
             </a>
             <a
               className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-zinc-900/70 hover:border-amber-400 hover:text-amber-300 transition-colors"
+              aria-label="Aya on Instagram"
               href="https://www.instagram.com/ayarestaurant2023/?next=%2F"
               target="_blank"
               rel="noreferrer"
             >
               <i className="fa-brands fa-instagram" />
-            </a>
-            <a
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-zinc-900/70 hover:border-amber-400 hover:text-amber-300 transition-colors"
-              href="#"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <i className="fa-brands fa-facebook-f" />
             </a>
           </div>
         </div>

@@ -62,10 +62,11 @@ const menuContent = (
     </p>
     <div className="">
       <p className="mt-2 mb-6">
-        Click the icons below to see our starters, mains and deserts.
+        Click the icons below to see our starters, mains and desserts.
       </p>
       <a
         className="inline-flex text-xl cursor-pointer mr-2"
+        aria-label="Main menu (PDF)"
         href="/aya-main-menu-updated.pdf"
         target="_blank"
         rel="noreferrer"
@@ -77,6 +78,7 @@ const menuContent = (
       </a>
       <a
         className="inline-flex text-xl cursor-pointer ml-2"
+        aria-label="Desserts menu (PDF)"
         href="/aya-desert-menu-updated.pdf"
         target="_blank"
         rel="noreferrer"
@@ -100,7 +102,7 @@ const reservationContent = (
       perfect date and time for your dining experience.
     </p>
     <p className="mt-2">
-      Alternatively, you can drop us an email at reservations@ayarestaurant.com.
+      Alternatively, you can drop us an email at reservations@ayarestaurant.co.uk.
       We will promptly confirm your booking, ensuring that your visit to Aya is
       a memorable one. We can't wait to welcome you to our restaurant and offer
       you an authentic taste of Turkey with warm hospitality and exquisite
