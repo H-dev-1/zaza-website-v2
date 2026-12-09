@@ -26,3 +26,12 @@ The site is built into `dist/`. DigitalOcean uses `npm run build:digitalocean`.
 - Phone and email on the reservations cards: `src/components/reservations.tsx`.
 - Page text (About, Menu, Reservations): `src/App.tsx`.
 - Page title and search description: `index.html`.
+
+## End-to-end tests
+
+```
+npx playwright install chromium   # first time only
+npm run test:e2e
+```
+
+The tests build the site, serve it, and check it in headless Chrome at desktop and phone sizes: title and description, contact details, dead links, footer icons, menu PDFs and the mobile menu. The tests are in `e2e/site.spec.ts`.
